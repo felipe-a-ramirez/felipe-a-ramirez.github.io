@@ -24,6 +24,7 @@
 | 10. Space of lattices                  | Mahler's compactness criterion                          | Dani's correspondence                                                                       |
 | 11. Hyperbolic plane                   | Hyperbolic metric, isometries                           | Geodesics, $\mathrm{PSL}(2,\mathbb{R})$ action                                              |
 | 12. CFs and geodesics                  | Continued fraction coefficients and cusp excursions     | ---                                                                                         |
+| 13. Fractal dimensions                 | Hausdorff measure and dimension                         | Jarnik--Besicovitch theorem                                                                 |
 
 
 #+BEGIN_EXPORT html
