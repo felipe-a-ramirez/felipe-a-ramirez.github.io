@@ -4,22 +4,6 @@
 *Time:* Thursdays, 4:30 PM - 5:30 PM @@html:&middot;@@
 *Location:* Exley Science Center 121 
 
-*  Fall 2026 Schedule
-
-#+ATTR_HTML: :class schedule
-| date   | speaker                                              | title                                                                                |
-|--------+------------------------------------------------------+--------------------------------------------------------------------------------------|
-| Oct 1  | [[https://sites.google.com/view/zomback][Jenna Zomback]]  @@html:<br>@@  Amherst College        | Chaining in measurable dynamics                                                      |
-| Oct 8  |                                                      |                                                                                      |
-| Oct 15 | [[https://sites.google.com/view/manuelhauke/][Manuel Hauke-Treuer]]  @@html:<br>@@  TU Graz, Austria | Covering the circle with random arcs, with applications to Diophantine approximation |
-| Oct 22 |                                                      |                                                                                      |
-| Oct 29 | [[https://www.wesleyan.edu/about/directory/profile.html?id=mtrang][Matthew Trang]]  @@html:<br>@@  Wesleyan Univ          | Covering Relations in the Poset of Combinatorial Neural Codes                        |
-| Nov 5  | [[https://sites.google.com/view/joe-macula][Joe Macula]]  @@html:<br>@@  Wake Forest Univ          | Algorithms for solving the isogeny problem using orientations                        |
-| Nov 12 |                                                      |                                                                                      |
-| Nov 19 | =[cancelled]=                                        |                                                                                      |
-| Nov 26 | ---                                                  | ---                                                                                  |
-| Dec 3  |                                                      |                                                                                      |
-| Dec 10 |                                                      |                                                                                      |
 
 
 *  Spring 2027 Schedule
@@ -42,6 +26,32 @@
 | Apr 22                                                                                                           |                                                                                         |                                                                                                        |
 | Apr 29                                                                                                           |                                                                                         |                                                                                                        |
 
+
+
+
+#+BEGIN_EXPORT html
+<details>
+<summary>Fall 2026 Schedule</summary>
+  #+END_EXPORT
+
+#+ATTR_HTML: :class schedule
+| date   | speaker                                              | title                                                                                |
+|--------+------------------------------------------------------+--------------------------------------------------------------------------------------|
+| Oct 1  | [[https://sites.google.com/view/zomback][Jenna Zomback]]  @@html:<br>@@  Amherst College        | Chaining in measurable dynamics                                                      |
+| Oct 8  |                                                      |                                                                                      |
+| Oct 15 | [[https://sites.google.com/view/manuelhauke/][Manuel Hauke-Treuer]]  @@html:<br>@@  TU Graz, Austria | Covering the circle with random arcs, with applications to Diophantine approximation |
+| Oct 22 |                                                      |                                                                                      |
+| Oct 29 | [[https://www.wesleyan.edu/about/directory/profile.html?id=mtrang][Matthew Trang]]  @@html:<br>@@  Wesleyan Univ          | Covering Relations in the Poset of Combinatorial Neural Codes                        |
+| Nov 5  | [[https://sites.google.com/view/joe-macula][Joe Macula]]  @@html:<br>@@  Wake Forest Univ          | Algorithms for solving the isogeny problem using orientations                        |
+| Nov 12 |                                                      |                                                                                      |
+| Nov 19 | =[cancelled]=                                        |                                                                                      |
+| Nov 26 | ---                                                  | ---                                                                                  |
+| Dec 3  |                                                      |                                                                                      |
+| Dec 10 |                                                      |                                                                                      |
+
+#+BEGIN_EXPORT html
+</details>
+#+END_EXPORT
 
 @@html:<small>@@ Contact: [[file:index.html][Felipe A. Ramírez]]@@html:</small>@@
 
