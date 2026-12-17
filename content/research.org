@@ -29,7 +29,7 @@ papers are on the [[https://arxiv.org/a/ramirez_f_1.html][arxiv]].
     
  5. Twisted approximation with restricted denominators \\
     with M. Hauke \\
-    /Submitted/
+    /Proceedings of the American Mathematical Society/, to appear
     
  6. The Duffin--Schaeffer conjecture with a moving target \\
     with M. Hauke \\
